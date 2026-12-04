@@ -25,5 +25,4 @@ to
 push 
 some 
 code 
-to
-Github
+t
