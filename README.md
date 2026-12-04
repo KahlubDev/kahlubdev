@@ -24,4 +24,3 @@ Day
 to 
 push 
 some 
-code 
