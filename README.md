@@ -1,4 +1,3 @@
-
 ### Caleb Njogu
 
 Full-stack developer based in Kenya. I build web applications and backend systems with a focus on practical security and clean delivery.
