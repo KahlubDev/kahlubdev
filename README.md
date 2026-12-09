@@ -22,3 +22,4 @@ Pushing
 and 
 improving 
 daily 
+No excuses given
