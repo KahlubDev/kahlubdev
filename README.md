@@ -22,4 +22,3 @@ Another
 Day 
 another 
 chance
-consistency is key
