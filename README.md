@@ -24,4 +24,3 @@ daily
 to
 the 
 very
-end
