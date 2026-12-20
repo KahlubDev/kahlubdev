@@ -28,4 +28,3 @@ don't
 stop 
 till 
 the 
-very
