@@ -24,4 +24,3 @@ is
 stuck 
 in 
 my 
-head
