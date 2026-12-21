@@ -27,5 +27,3 @@ my
 head
 my 
 heart 
-and 
-I 
