@@ -22,5 +22,4 @@ Final
 Pushes 
 As 
 The 
-Year 
-Comes to a close 
+Year
